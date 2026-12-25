@@ -17,7 +17,7 @@ What makes it worth keeping is the moderation layer — a "safe guard" system th
 | **Contents** | 3 source files · 1 icon sheet |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/music-jam
+https://atomixentertainment.org/music-jam
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
